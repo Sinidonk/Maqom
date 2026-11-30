@@ -1,220 +1,183 @@
-/* =====================================================================
-   Daftar-Ayat.js
-   ===================================================================== */
 window.DaftarAyat = {
-
-  /* =============================== BAYATI =============================== */
   "Bayati": {
     "Qoror": {
-      rumus: '<tr><td dir="rtl">بَدَأْتُ بِبِسْمِ اللّٰهِ فِي النَّظْمِ أَوَّلًا</td></tr><tr><td dir="rtl">تَبَارَكَ رَحْمَانًا رَحِيْمًا وَمَوْئِلًا</td></tr>',
-      rumusIdn: "Qoror : Rendah",
-      ayat: '<tr><td dir="rtl">الٓمٓ</td></tr><tr><td dir="rtl">ذٰلِكَ الْكِتٰبُ لَا رَيْبَ ۛ فِيْهِ ۛ هُدًى لِّلْمُتَّقِيْنَۙ</td></tr><tr><td dir="rtl">الَّذِيْنَ يُؤْمِنُوْنَ بِالْغَيْبِ وَيُقِيْمُوْنَ الصَّلٰوةَ وَمِمَّا رَزَقْنٰهُمْ يُنْفِقُوْنَۙ</td></tr>',
-      ayatIdn: "Alif Lam Mim. Kitab (Al-Qur'an) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa. (Yaitu) mereka yang beriman kepada yang gaib, melaksanakan shalat, dan menginfakkan sebagian rezeki yang Kami berikan kepada mereka. (QS. Al-Baqarah: 1-3)"
+      rumus: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">نُورُ النَّبِي عَلَى الْعَوْلِ اسْفَارًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فَأَبَانَ أَسْبَابَ الرَّشَادِ وَأَظْهَارًا</div></div></div>
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَشَرِيْعَةُ الْإِسْلَامِ رَاقَ رُوَاعُهَا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَالْكُفْرُ أَصْبَحَ جَيْشُهُ مُتَقَهْقِرًا</div></div></div>
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">لَمَّا أَتَى خَيْرُ الْأَنَامِ بِدِيْنِهِ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَانْحَلَّ مَا عَقَدَ الْغُوَاةَ مِنَ الْعُرَى</div></div></div>
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">هَامُوْا جَمِيْعًا بِالنَّبِيِّ وَدِيْنِهِ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَالْكُفْرُ بَعْدَ الْعُرْفِ صَارَ مُنْكَرًا</div></div></div>
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَاسْتَبْشَرُوْا بِالْمُصْطَفَى وَبِنُوْرِهِ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَالْكُلُّ صَاحَ مُهَلِّلًا وَمُكَبِّرًا</div></div></div>
+      `,
+      rumusIdn: "Rumus Qoror Bayati",
+      ayat: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">الٓمٓ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">ذٰلِكَ الْكِتٰبُ لَا رَيْبَ ۛ فِيْهِ ۛ هُدًى لِّلْمُتَّقِيْنَۙ</div></div></div>
+      `,
+      ayatIdn: "Alif Lam Mim. Kitab (Al-Qur'an) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa."
     },
     "Nawa": {
-      rumus: '<tr><td dir="rtl">بَدَأْتُ بِبِسْمِ اللّٰهِ فِي النَّظْمِ أَوَّلًا</td></tr><tr><td dir="rtl">تَبَارَكَ رَحْمَانًا رَحِيْمًا وَمَوْئِلًا</td></tr>',
-      rumusIdn: "Nawa : Sedang",
-      ayat: '<tr><td dir="rtl">وَالَّذِيْنَ يُؤْمِنُوْنَ بِمَآ اُنْزِلَ اِلَيْكَ وَمَآ اُنْزِلَ مِنْ قَبْلِكَۚ وَبِالْاٰخِرَةِ هُمْ يُوْقِنُوْنَۗ</td></tr><tr><td dir="rtl">اُولٰۤىِٕكَ عَلٰى هُدًى مِّنْ رَّبِّهِمْۚ وَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَ</td></tr>',
-      ayatIdn: "Dan mereka yang beriman kepada (Al-Qur'an) yang diturunkan kepadamu (Muhammad) dan (kitab-kitab) yang telah diturunkan sebelum engkau, dan mereka yakin akan adanya akhirat. Merekalah yang mendapat petunjuk dari Tuhannya, dan mereka itulah orang-orang yang beruntung. (QS. Al-Baqarah: 4-5)"
+      rumus: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">نُورُ النَّبِي عَلَى الْعَوْلِ اسْفَارًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فَأَبَانَ أَسْبَابَ الرَّشَادِ وَأَظْهَارًا</div></div></div>
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَشَرِيْعَةُ الْإِسْلَامِ رَاقَ رُوَاعُهَا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَالْكُفْرُ أَصْبَحَ جَيْشُهُ مُتَقَهْقِرًا</div></div></div>
+      `,
+      rumusIdn: "Rumus Nawa Bayati",
+      ayat: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَالَّذِيْنَ يُؤْمِنُوْنَ بِمَآ اُنْزِلَ اِلَيْكَ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَمَآ اُنْزِلَ مِنْ قَبْلِكَۚ وَبِالْاٰخِرَةِ هُمْ يُوْقِنُوْنَۗ</div></div></div>
+      `,
+      ayatIdn: "Dan mereka yang beriman kepada (Al-Qur'an) yang diturunkan kepadamu (Muhammad) dan (kitab-kitab) yang telah diturunkan sebelum engkau, dan mereka yakin akan adanya akhirat."
     },
     "Husaini": {
-      rumus: '<tr><td dir="rtl">وَثَنَّيْتُ صَلَّى اللّٰهُ رَبِّي عَلَى الرِّضَا</td></tr><tr><td dir="rtl">مُحَمَّدٍ الْمُهْدٰى إِلَى النَّاسِ مُرْسَلًا</td></tr>',
-      rumusIdn: "Husaini",
-      ayat: '<tr><td dir="rtl">اِنَّ الَّذِيْنَ كَفَرُوْا سَوَآءٌ عَلَيْهِمْ ءَاَنْذَرْتَهُمْ اَمْ لَمْ تُنْذِرْهُمْ لَا يُؤْمِنُوْنَ ۚ</td></tr>',
-      ayatIdn: "Sesungguhnya orang-orang kafir, sama saja bagi mereka, engkau (Muhammad) beri peringatan atau tidak engkau beri peringatan, mereka tidak akan beriman. (QS. Al-Baqarah: 6)"
+      rumus: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَثَنَّيْتُ صَلَّى اللّٰهُ رَبِّي عَلَى الرِّضَا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">مُحَمَّدٍ الْمُهْدٰى إِلَى النَّاسِ مُرْسَلًا</div></div></div>
+      `,
+      rumusIdn: "Rumus Husaini",
+      ayat: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">اِنَّ الَّذِيْنَ كَفَرُوْا سَوَآءٌ عَلَيْهِمْ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">ءَاَنْذَرْتَهُمْ اَمْ لَمْ تُنْذِرْهُمْ لَا يُؤْمِنُوْنَ ۚ</div></div></div>
+      `,
+      ayatIdn: "Sesungguhnya orang-orang kafir, sama saja bagi mereka, engkau (Muhammad) beri peringatan atau tidak engkau beri peringatan, mereka tidak akan beriman."
     },
     "Jawab": {
-      rumus: '<tr><td dir="rtl">وَعِتْرَتِهِ ثُمَّ الصَّحَابَةِ ثُمَّ مَنْ</td></tr><tr><td dir="rtl">تَلَاهُمْ عَلَى الْإِحْسَانِ بِالْخَيْرِ وَالْألَا</td></tr>',
-      rumusIdn: "Jawab : Naik",
-      ayat: '<tr><td dir="rtl">خَتَمَ اللّٰهُ عَلٰى قُلُوْبِهِمْ وَعَلٰى سَمْعِهِمْۗ وَعَلٰٓى اَبْصَارِهِمْ غِشَاوَةٌۚ وَلَهُمْ عَذَابٌ عَظِيْمٌ ۖ</td></tr>',
-      ayatIdn: "Allah telah mengunci hati dan pendengaran mereka, dan penglihatan mereka ditutup. Dan mereka akan mendapat azab yang berat. (QS. Al-Baqarah: 7)"
+      rumus: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَعِتْرَتِهِ ثُمَّ الصَّحَابَةِ ثُمَّ مَنْ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">تَلَاهُمْ عَلَى الْإِحْسَانِ بِالْخَيْرِ وَالْألَا</div></div></div>
+      `,
+      rumusIdn: "Rumus Jawab",
+      ayat: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">خَتَمَ اللّٰهُ عَلٰى قُلُوْبِهِمْ وَعَلٰى سَمْعِهِمْۗ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَعَلٰٓى اَبْصَارِهِمْ غِشَاوَةٌۚ وَلَهُمْ عَذَابٌ عَظِيْمٌ ۖ</div></div></div>
+      `,
+      ayatIdn: "Allah telah mengunci hati dan pendengaran mereka, dan penglihatan mereka ditutup. Dan mereka akan mendapat azab yang berat."
     },
     "Jawabul Jawab": {
-      rumus: '<tr><td dir="rtl">وَلَاثِتْ أَنَّ الْحَمْدَ لِلَّهِ دَائِمًا</td></tr><tr><td dir="rtl">وَمَا لَيْسَ مَبْدُوْءًا بِهِ أَجْدَمُ الْعُلَا</td></tr>',
-      rumusIdn: "Jawabul Jawab : Naik Tertinggi",
-      ayat: '<tr><td dir="rtl">وَمِنَ النَّاسِ مَنْ يَّقُوْلُ اٰمَنَّا بِاللّٰهِ وَبِالْيَوْمِ الْاٰخِرِ وَمَا هُمْ بِمُؤْمِنِيْنَ ۘ</td></tr>',
-      ayatIdn: "Dan di antara manusia ada yang berkata, \"Kami beriman kepada Allah dan hari akhir,\" padahal sesungguhnya mereka itu bukanlah orang-orang yang beriman. (QS. Al-Baqarah: 8)"
+      rumus: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَلَاثِتْ أَنَّ الْحَمْدَ لِلَّهِ دَائِمًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَمَا لَيْسَ مَبْدُوْءًا بِهِ أَجْدَمُ الْعُلَا</div></div></div>
+      `,
+      rumusIdn: "Rumus Jawabul Jawab",
+      ayat: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَمِنَ النَّاسِ مَنْ يَّقُوْلُ اٰمَنَّا بِاللّٰهِ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَبِالْيَوْمِ الْاٰخِرِ وَمَا هُمْ بِمُؤْمِنِيْنَ ۘ</div></div></div>
+      `,
+      ayatIdn: "Dan di antara manusia ada yang berkata, \"Kami beriman kepada Allah dan hari akhir,\" padahal sesungguhnya mereka itu bukanlah orang-orang yang beriman."
     },
     "Suri": {
-      rumus: '<tr><td dir="rtl">وَبَعْدُ فَحَبْلُ اللهِ فِينَا كِتَابُهُ</td></tr><tr><td dir="rtl">فَجَاهِدْ بِهِ حِبْلَ الْعِدَا مُتَحَبِّلًا</td></tr>',
-      rumusIdn: "S : Naik",
-      ayat: '<tr><td dir="rtl">يُخٰدِعُوْنَ اللّٰهَ وَالَّذِيْنَ اٰمَنُوْاۚ وَمَا يَخْدَعُوْنَ اِلَّآ اَنْفُسَهُمْ وَمَا يَشْعُرُوْنَۗ</td></tr>',
-      ayatIdn: "Mereka hendak menipu Allah dan orang-orang yang beriman, padahal mereka hanya menipu dirinya sendiri tanpa mereka sadari. (QS. Al-Baqarah: 9)"
+      rumus: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">وَبَعْدُ فَحَبْلُ اللهِ فِينَا كِتَابُهُ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فَجَاهِدْ بِهِ حِبْلَ الْعِدَا مُتَحَبِّلًا</div></div></div>
+      `,
+      rumusIdn: "Rumus Suri",
+      ayat: `
+        <div class="bait-row"><div class="col-right"><div class="arabic-text">يُخٰدِعُوْنَ اللّٰهَ وَالَّذِيْنَ اٰمَنُوْاۚ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَمَا يَخْدَعُوْنَ اِلَّآ اَنْفُسَهُمْ وَمَا يَشْعُرُوْنَۗ</div></div></div>
+      `,
+      ayatIdn: "Mereka hendak menipu Allah dan orang-orang yang beriman, padahal mereka hanya menipu dirinya sendiri tanpa mereka sadari."
     }
   },
-
-  /* =============================== SHOBA =============================== */
   "Shoba": {
     "Dasar": {
-      rumus: '<tr><td dir="rtl">وَإِنَّ كِتَابَ اللهِ أَوْثَقُ شَافِعٍ</td></tr><tr><td dir="rtl">وَأَغْنَى غَنَاءً وَاهِبًا مُتَفَضِّلًا</td></tr>',
-      rumusIdn: "Dasar",
-      ayat: '<tr><td dir="rtl">وَاِذَا لَقُوا الَّذِيْنَ اٰمَنُوْا قَالُوْٓا اٰمَنَّاۚ</td></tr>',
-      ayatIdn: "Dan apabila mereka (orang-orang munafik) bertemu dengan orang-orang yang beriman, mereka berkata, \"Kami telah beriman.\" (QS. Al-Baqarah: 14)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَإِنَّ كِتَابَ اللهِ أَوْثَقُ شَافِعٍ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَأَغْنَى غَنَاءً وَاهِبًا مُتَفَضِّلًا</div></div></div>`,
+      rumusIdn: "Rumus Dasar Shoba",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَاِذَا لَقُوا الَّذِيْنَ اٰمَنُوْا قَالُوْٓا اٰمَنَّاۚ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَاِذَا خَلَوْا اِلٰى شَيَاطِيْنِهِمْۙ قَالُوْٓا اِنَّا مَعَكُمْ</div></div></div>`,
+      ayatIdn: "Dan apabila mereka (orang-orang munafik) bertemu dengan orang-orang yang beriman, mereka berkata, \"Kami telah beriman.\" Tetapi apabila mereka kembali kepada setan-setan (pemimpin-pemimpin) mereka, mereka berkata, \"Sesungguhnya kami bersama kamu.\""
     },
     "Asyiron": {
-      rumus: '<tr><td dir="rtl">وَتَرْدَادُهُ يَزْدَادُ فِيْهِ تَحَمُّلًا</td></tr><tr><td dir="rtl">وَخَيْرُ جَلِيْسٍ لَا يَمَلُّ حَدِيْثُهُ</td></tr>',
-      rumusIdn: "Asyiron",
-      ayat: '<tr><td dir="rtl">وَاِذَا خَلَوْا اِلٰى شَيَاطِيْنِهِمْۙ قَالُوْٓا اِنَّا مَعَكُمْ اِنَّمَا نَحْنُ مُسْتَهْزِءُوْنَ</td></tr>',
-      ayatIdn: "Tetapi apabila mereka kembali kepada setan-setan (pemimpin-pemimpin) mereka, mereka berkata, \"Sesungguhnya kami bersama kamu, kami hanya berolok-olok.\" (QS. Al-Baqarah: 14)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَتَرْدَادُهُ يَزْدَادُ فِيْهِ تَحَمُّلًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَخَيْرُ جَلِيْسٍ لَا يَمَلُّ حَدِيْثُهُ</div></div></div>`,
+      rumusIdn: "Rumus Asyiron Shoba",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">اِنَّمَا نَحْنُ مُسْتَهْزِءُوْنَ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">اَللّٰهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِيْ طُغْيَانِهِمْ يَعْمَهُوْنَ</div></div></div>`,
+      ayatIdn: "Sesungguhnya kami hanya berolok-olok. Allah akan memperolok-olokkan mereka dan membiarkan mereka terombang-ambing dalam kesesatan."
     },
     "Ajami": {
-      rumus: '<tr><td dir="rtl">مِنَ الْقَبْرِ يَلْقَاهُ سَنًا مُتَهَلِّلًا</td></tr><tr><td dir="rtl">وَحَيْثُ الْفَتَى يَرْتَاعُ فِيْ ظُلُمَاتِهِ</td></tr>',
-      rumusIdn: "Ajami",
-      ayat: '<tr><td dir="rtl">اَللّٰهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِيْ طُغْيَانِهِمْ يَعْمَهُوْنَ</td></tr>',
-      ayatIdn: "Allah akan memperolok-olokkan mereka dan membiarkan mereka terombang-ambing dalam kesesatan. (QS. Al-Baqarah: 15)"
-    },
-    "Bustanjar": {
-      rumus: '<tr><td dir="rtl">وَمَنْ أَجْلِهِ فِيْ ذِرْوَةِ الْعِزِّ يُحْتَلَا</td></tr><tr><td dir="rtl">هُنَالِكَ يَبْنِيْهِ مَقِيْلًا وَرَوْضَةً</td></tr>',
-      rumusIdn: "Bustanjar",
-      ayat: '<tr><td dir="rtl">اُولٰۤىِٕكَ الَّذِيْنَ اشْتَرَوُا الضَّلٰلَةَ بِالْهُدٰىۖ فَمَا رَبِحَتْ تِّجَارَتُهُمْ وَمَا كَانُوْا مُهْتَدِيْنَ</td></tr>',
-      ayatIdn: "Mereka itulah yang membeli kesesatan dengan petunjuk. Maka perdagangan mereka itu tidak beruntung dan mereka tidak mendapat petunjuk. (QS. Al-Baqarah: 16)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">مِنَ الْقَبْرِ يَلْقَاهُ سَنًا مُتَهَلِّلًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَحَيْثُ الْفَتَى يَرْتَاعُ فِيْ ظُلُمَاتِهِ</div></div></div>`,
+      rumusIdn: "Rumus Ajami Shoba",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">اُولٰۤىِٕكَ الَّذِيْنَ اشْتَرَوُا الضَّلٰلَةَ بِالْهُدٰىۖ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فَمَا رَبِحَتْ تِّجَارَتُهُمْ وَمَا كَانُوْا مُهْتَدِيْنَ</div></div></div>`,
+      ayatIdn: "Mereka itulah yang membeli kesesatan dengan petunjuk. Maka perdagangan mereka itu tidak beruntung dan mereka tidak mendapat petunjuk."
     }
   },
-
-  /* =============================== HIJAZ =============================== */
   "Hijaz": {
     "Dasar": {
-      rumus: '<tr><td dir="rtl">بِوُرْدَةٍ وَسَطَ الرِّيَاضِ مُطَلَّةً</td></tr><tr><td dir="rtl">تُزْرِي بِوُجْدِ ذَاتِ حَضْرَ عَاطِرًا</td></tr>',
-      rumusIdn: "Dasar",
-      ayat: '<tr><td dir="rtl">صُمٌّۢ بُكْمٌ عُمْيٌ فَهُمْ لَا يَرْجِعُوْنَ</td></tr>',
-      ayatIdn: "(Mereka) tuli, bisu, dan buta, sehingga mereka tidak dapat kembali (ke jalan yang benar). (QS. Al-Baqarah: 18)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">بِوُرْدَةٍ وَسَطَ الرِّيَاضِ مُطَلَّةً</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">تُزْرِي بِوُجْدِ ذَاتِ حَضْرَ عَاطِرًا</div></div></div>`,
+      rumusIdn: "Rumus Dasar Hijaz",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">صُمٌّۢ بُكْمٌ عُمْيٌ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فَهُمْ لَا يَرْجِعُوْنَ</div></div></div>`,
+      ayatIdn: "(Mereka) tuli, bisu, dan buta, sehingga mereka tidak dapat kembali (ke jalan yang benar)."
     },
     "Nawa Kard": {
-      rumus: '<tr><td dir="rtl">وَرَوْضٌ عَنْ صَنِيْعِ الْغَيْثِ رَاضٍ</td></tr><tr><td dir="rtl">كَمَا رَضِيَ الصَّدِيْقُ عَنِ الصَّدِيْقِ</td></tr>',
-      rumusIdn: "Nawa Kard",
-      ayat: '<tr><td dir="rtl">اَوْ كَصَيِّبٍ مِّنَ السَّمَاۤءِ فِيْهِ ظُلُمٰتٌ وَّرَعْدٌ وَّبَرْقٌۚ</td></tr>',
-      ayatIdn: "Atau seperti (orang yang ditimpa) hujan lebat dari langit yang disertai kegelapan, petir, dan kilat. (QS. Al-Baqarah: 19)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَرَوْضٌ عَنْ صَنِيْعِ الْغَيْثِ رَاضٍ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">كَمَا رَضِيَ الصَّدِيْقُ عَنِ الصَّدِيْقِ</div></div></div>`,
+      rumusIdn: "Rumus Nawa Kard",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">اَوْ كَصَيِّبٍ مِّنَ السَّمَاۤءِ فِيْهِ ظُلُمٰتٌ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَّرَعْدٌ وَّبَرْقٌۚ</div></div></div>`,
+      ayatIdn: "Atau seperti (orang yang ditimpa) hujan lebat dari langit yang disertai kegelapan, petir, dan kilat."
     },
     "Kard Kurd": {
-      rumus: '<tr><td dir="rtl">إِذَا مَا الْقَطْرُ أَسْعَدَهُ صَبُوْحًا</td></tr><tr><td dir="rtl">أَتَمَّ لَهُ الصَّنِيْعَةَ فِي الْغُبُوْقِ</td></tr>',
-      rumusIdn: "Kard Kurd",
-      ayat: '<tr><td dir="rtl">يَجْعَلُوْنَ اَصَابِعَهُمْ فِيْٓ اٰذَانِهِمْ مِّنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِۗ</td></tr>',
-      ayatIdn: "Mereka menyumbat telinganya dengan ujung jarinya karena (mendengar suara) petir, sebab takut akan mati. (QS. Al-Baqarah: 19)"
-    },
-    "Variasi": {
-      rumus: '<tr><td dir="rtl">كَأَنَّ غُصُوْنَهُ سُقِيَةٌ رَحِيْقًا</td></tr><tr><td dir="rtl">فَمَا سَقَتْ مَبِيْسَ شُرَّابِ الرَّحِيْقِ</td></tr>',
-      rumusIdn: "Variasi",
-      ayat: '<tr><td dir="rtl">وَاللّٰهُ مُحِيْطٌۢ بِالْكٰفِرِيْنَ</td></tr>',
-      ayatIdn: "Dan Allah meliputi orang-orang yang kafir. (QS. Al-Baqarah: 19)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">إِذَا مَا الْقَطْرُ أَسْعَدَهُ صَبُوْحًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">أَتَمَّ لَهُ الصَّنِيْعَةَ فِي الْغُبُوْقِ</div></div></div>`,
+      rumusIdn: "Rumus Kard Kurd",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">يَجْعَلُوْنَ اَصَابِعَهُمْ فِيْٓ اٰذَانِهِمْ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">مِّنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِۗ</div></div></div>`,
+      ayatIdn: "Mereka menyumbat telinganya dengan ujung jarinya karena (mendengar suara) petir, sebab takut akan mati."
     }
   },
-
-  /* =============================== NAHAWAND =============================== */
   "Nahawand": {
     "Asli": {
-      rumus: '<tr><td dir="rtl">اللَّيْلُ مِنْ حَوْلِيْ هُدُوْءٌ قَاتِلٌ</td></tr><tr><td dir="rtl">وَالدِّكْرَيَاتُ تَمُوْرُ فِيْ وَجْدَانِ</td></tr>',
-      rumusIdn: "Asli",
-      ayat: '<tr><td dir="rtl">يَكَادُ الْبَرْقُ يَخْطَفُ اَبْصَارَهُمْۗ كُلَّمَآ اَضَاۤءَ لَهُمْ مَّشَوْا فِيْهِۚ</td></tr>',
-      ayatIdn: "Hampir saja kilat itu menyambar penglihatan mereka. Setiap kali (kilat itu) menyinari, mereka berjalan di bawah (sinar) itu. (QS. Al-Baqarah: 20)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">اللَّيْلُ مِنْ حَوْلِيْ هُدُوْءٌ قَاتِلٌ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَالدِّكْرَيَاتُ تَمُوْرُ فِيْ وَجْدَانِ</div></div></div>`,
+      rumusIdn: "Rumus Asli Nahawand",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">يَكَادُ الْبَرْقُ يَخْطَفُ اَبْصَارَهُمْۗ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">كُلَّمَآ اَضَاۤءَ لَهُمْ مَّشَوْا فِيْهِۚ</div></div></div>`,
+      ayatIdn: "Hampir saja kilat itu menyambar penglihatan mereka. Setiap kali (kilat itu) menyinari, mereka berjalan di bawah (sinar) itu."
     },
     "Mutawasith": {
-      rumus: '<tr><td dir="rtl">وَيَهْدِيْنِيْ أُمْنِيْ فَأَنْشُدُ رَاحَتِيْ</td></tr><tr><td dir="rtl">فِيْ بَضْعِ آيَاتٍ مِنَ الْقُرْآنِ</td></tr>',
-      rumusIdn: "Mutawasith",
-      ayat: '<tr><td dir="rtl">وَاِذَآ اَظْلَمَ عَلَيْهِمْ قَامُوْاۗ وَلَوْ شَاۤءَ اللّٰهُ لَذَهَبَ بِسَمْعِهِمْ وَاَبْصَارِهِمْۗ</td></tr>',
-      ayatIdn: "Dan apabila kilat itu hilang (menyinari mereka), mereka terhenti. Dan sekiranya Allah menghendaki, niscaya Dia hilangkan pendengaran dan penglihatan mereka. (QS. Al-Baqarah: 20)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَيَهْدِيْنِيْ أُمْنِيْ فَأَنْشُدُ رَاحَتِيْ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فِيْ بَضْعِ آيَاتٍ مِنَ الْقُرْآنِ</div></div></div>`,
+      rumusIdn: "Rumus Mutawasith",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَاِذَآ اَظْلَمَ عَلَيْهِمْ قَامُوْاۗ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَلَوْ شَاۤءَ اللّٰهُ لَذَهَبَ بِسَمْعِهِمْ وَاَبْصَارِهِمْۗ</div></div></div>`,
+      ayatIdn: "Dan apabila kilat itu hilang (menyinari mereka), mereka terhenti. Dan sekiranya Allah menghendaki, niscaya Dia hilangkan pendengaran dan penglihatan mereka."
     },
     "Jawab": {
-      rumus: '<tr><td dir="rtl">وَالنَّفْسُ بَيْنَ جَوَانِحٍ شَفَّافَةٍ</td></tr><tr><td dir="rtl">دَبَّ الْخُشُوْعُ بِهَا فَهَزَّ كِيَانِيْ</td></tr>',
-      rumusIdn: "Jawab",
-      ayat: '<tr><td dir="rtl">اِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ</td></tr>',
-      ayatIdn: "Sungguh, Allah Mahakuasa atas segala sesuatu. (QS. Al-Baqarah: 20)"
-    },
-    "Jawabul Jawab": {
-      rumus: '<tr><td dir="rtl">قَدْ عِشْتُ أُوْمِنُ بِالْإِلَهِ وَلَمْ أَذُقْ</td></tr><tr><td dir="rtl">إِلَّا أَخِيْرًا لَذَّةَ الْإِيْمَانِ</td></tr>',
-      rumusIdn: "Jawabul Jawab",
-      ayat: '<tr><td dir="rtl">يٰٓاَيُّهَا النَّاسُ اعْبُدُوْا رَبَّكُمُ الَّذِيْ خَلَقَكُمْ وَالَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَ</td></tr>',
-      ayatIdn: "Wahai manusia! Sembahlah Tuhanmu yang telah menciptakan kamu dan orang-orang yang sebelum kamu, agar kamu bertakwa. (QS. Al-Baqarah: 21)"
-    },
-    "Iroqi": {
-      rumus: '<tr><td dir="rtl">قَدْ عِشْتُ أُوْمِنُ بِالْإِلَهِ وَلَمْ أَذُقْ</td></tr><tr><td dir="rtl">إِلَّا أَخِيْرًا لَذَّةَ الْإِيْمَانِ</td></tr>',
-      rumusIdn: "Iroqi (Nakhrij & Kuflah)",
-      ayat: '<tr><td dir="rtl">يٰٓاَيُّهَا النَّاسُ اعْبُدُوْا رَبَّكُمُ الَّذِيْ خَلَقَكُمْ وَالَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَ</td></tr>',
-      ayatIdn: "Wahai manusia! Sembahlah Tuhanmu yang telah menciptakan kamu dan orang-orang yang sebelum kamu, agar kamu bertakwa. (QS. Al-Baqarah: 21)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَالنَّفْسُ بَيْنَ جَوَانِحٍ شَفَّافَةٍ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">دَبَّ الْخُشُوْعُ بِهَا فَهَزَّ كِيَانِيْ</div></div></div>`,
+      rumusIdn: "Rumus Jawab",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">اِنَّ اللّٰهَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">-</div></div></div>`,
+      ayatIdn: "Sungguh, Allah Mahakuasa atas segala sesuatu."
     }
   },
-
-  /* =============================== ROST =============================== */
   "Rost": {
     "Qoror": {
-      rumus: '<tr><td dir="rtl">أَشْرَقَ النُّوْرُ فِي الْعَوَالِمِ لَمَّا</td></tr><tr><td dir="rtl">بَشَّرَتْهَا بِأَحْمَدَ الْأَنْبِيَاءِ</td></tr>',
-      rumusIdn: "Qoror (Awal Maqom)",
-      ayat: '<tr><td dir="rtl">الَّذِيْ جَعَلَ لَكُمُ الْاَرْضَ فِرَاشًا وَّالسَّمَاۤءَ بِنَاۤءًۖ</td></tr>',
-      ayatIdn: "Dialah yang menjadikan bumi sebagai hamparan bagimu dan langit sebagai atap. (QS. Al-Baqarah: 22)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">أَشْرَقَ النُّوْرُ فِي الْعَوَالِمِ لَمَّا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">بَشَّرَتْهَا بِأَحْمَدَ الْأَنْبِيَاءِ</div></div></div>`,
+      rumusIdn: "Rumus Qoror Rost",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">الَّذِيْ جَعَلَ لَكُمُ الْاَرْضَ فِرَاشًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَّالسَّمَاۤءَ بِنَاۤءًۖ</div></div></div>`,
+      ayatIdn: "Dialah yang menjadikan bumi sebagai hamparan bagimu dan langit sebagai atap."
     },
     "Nawa": {
-      rumus: '<tr><td dir="rtl">بِالْيَتِيْمِ الْأُمِّيِّ وَالْبَشَرِ الْمُوحَى</td></tr><tr><td dir="rtl">إِلَيْهِ الْعُلُومَ وَالْأَنْبِيَاءِ</td></tr>',
-      rumusIdn: "Nawa",
-      ayat: '<tr><td dir="rtl">وَّاَنْزَلَ مِنَ السَّمَاۤءِ مَاۤءً فَاَخْرَجَ بِهٖ مِنَ الثَّمَرٰتِ رِزْقًا لَّكُمْۚ</td></tr>',
-      ayatIdn: "Dan Dia menurunkan air (hujan) dari langit, lalu Dia hasilkan dengan (air) itu buah-buahan sebagai rezeki untukmu. (QS. Al-Baqarah: 22)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">بِالْيَتِيْمِ الْأُمِّيِّ وَالْبَشَرِ الْمُوحَى</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">إِلَيْهِ الْعُلُومَ وَالْأَنْبِيَاءِ</div></div></div>`,
+      rumusIdn: "Rumus Nawa Rost",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَّاَنْزَلَ مِنَ السَّمَاۤءِ مَاۤءً</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فَاَخْرَجَ بِهٖ مِنَ الثَّمَرٰتِ رِزْقًا لَّكُمْۚ</div></div></div>`,
+      ayatIdn: "Dan Dia menurunkan air (hujan) dari langit, lalu Dia hasilkan dengan (air) itu buah-buahan sebagai rezeki untukmu."
     },
     "Jawab": {
-      rumus: '<tr><td dir="rtl">قُوَّةُ اللهِ إِنْ تَوَلَّتْ ضَعِيْفًا</td></tr><tr><td dir="rtl">تَعِبَتْ فِي مَرَاسِيْهِ الْأَقْوِيَاءُ</td></tr>',
-      rumusIdn: "Jawab",
-      ayat: '<tr><td dir="rtl">فَلَا تَجْعَلُوْا لِلّٰهِ اَنْدَادًا وَّاَنْتُمْ تَعْلَمُوْنَ</td></tr>',
-      ayatIdn: "Maka janganlah kamu menjadikan sekutu-sekutu bagi Allah, padahal kamu mengetahui. (QS. Al-Baqarah: 22)"
-    },
-    "Quflah Janjiron": {
-      rumus: '<tr><td dir="rtl">أَشْرَفُ الْمُرْسَلِيْنَ آيَتُهُ النُّطْقُ مُبَيِّنًا</td></tr><tr><td dir="rtl">وَقَوْمُهُ الْفُصَحَاءُ جَاءَ لِلنَّاسِ</td></tr>',
-      rumusIdn: "Quflah Janjiron",
-      ayat: '<tr><td dir="rtl">وَبَشِّرِ الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ اَنَّ لَهُمْ جَنّٰتٍ</td></tr>',
-      ayatIdn: "Dan sampaikanlah kabar gembira kepada orang-orang yang beriman dan beramal saleh, bahwa mereka akan mendapat surga-surga... (QS. Al-Baqarah: 25)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">قُوَّةُ اللهِ إِنْ تَوَلَّتْ ضَعِيْفًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">تَعِبَتْ فِي مَرَاسِيْهِ الْأَقْوِيَاءُ</div></div></div>`,
+      rumusIdn: "Rumus Jawab Rost",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">فَلَا تَجْعَلُوْا لِلّٰهِ اَنْدَادًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَّاَنْتُمْ تَعْلَمُوْنَ</div></div></div>`,
+      ayatIdn: "Maka janganlah kamu menjadikan sekutu-sekutu bagi Allah, padahal kamu mengetahui."
     }
   },
-
-  /* =============================== JIHARKAH =============================== */
   "Jiharkah": {
     "Qoror": {
-      rumus: '<tr><td dir="rtl">اَللّٰهُ زَادَ مُحَمَّدًا تَعْظِيْمًا</td></tr><tr><td dir="rtl">وَحَبَاهُ فَضْلًا مِنْ لَدُنْهُ عَمِيْمًا</td></tr>',
-      rumusIdn: "Qoror (Awal)",
-      ayat: '<tr><td dir="rtl">اِنَّ اللّٰهَ لَا يَسْتَحْيٖٓ اَنْ يَّضْرِبَ مَثَلًا مَّا بَعُوْضَةً فَمَا فَوْقَهَاۗ</td></tr>',
-      ayatIdn: "Sesungguhnya Allah tidak malu membuat perumpamaan (seekor) nyamuk atau yang lebih kecil dari itu. (QS. Al-Baqarah: 26)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">اَللّٰهُ زَادَ مُحَمَّدًا تَعْظِيْمًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَهَبَاهُ فَضْلًا مِّنْ لَّدُنْهُ عَمِيْمًا</div></div></div>`,
+      rumusIdn: "Rumus Qoror Jiharkah",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">اِنَّ اللّٰهَ لَا يَسْتَحْيٖٓ اَنْ يَّضْرِبَ مَثَلًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">مَّا بَعُوْضَةً فَمَا فَوْقَهَاۗ</div></div></div>`,
+      ayatIdn: "Sesungguhnya Allah tidak malu membuat perumpamaan (seekor) nyamuk atau yang lebih kecil dari itu."
     },
     "Nawa": {
-      rumus: '<tr><td dir="rtl">وَاخْتَصَّهُ فِي الْمُرْسَلِيْنَ كَرِيْمًا</td></tr><tr><td dir="rtl">ذَا رَأْفَةٍ بِالْمُؤْمِنِيْنَ رَحِيْمًا</td></tr>',
-      rumusIdn: "Nawa",
-      ayat: '<tr><td dir="rtl">فَاَمَّا الَّذِيْنَ اٰمَنُوْا فَيَعْلَمُوْنَ اَنَّهُ الْحَقُّ مِنْ رَّبِّهِمْۚ</td></tr>',
-      ayatIdn: "Maka adapun orang-orang yang beriman, mereka meyakini bahwa (perumpamaan) itu benar dari Tuhannya. (QS. Al-Baqarah: 26)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَاخْتَصَّهُ فِي الْمُرْسَلِيْنَ كَلِيْمًا</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">ذَارَأْفَةٍ بِالْمُؤْمِنِيْنَ رَحِيْمًا</div></div></div>`,
+      rumusIdn: "Rumus Nawa Jiharkah",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">فَاَمَّا الَّذِيْنَ اٰمَنُوْا فَيَعْلَمُوْنَ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">اَنَّهُ الْحَقُّ مِنْ رَّبِّهِمْۚ</div></div></div>`,
+      ayatIdn: "Maka adapun orang-orang yang beriman, mereka meyakini bahwa (perumpamaan) itu benar dari Tuhannya."
     },
     "Jawab": {
-      rumus: '<tr><td dir="rtl">مَدْحُ النَّبِيِّ بَهِيِّ الْوَجْهِ يُشْجِيْنِي</td></tr><tr><td dir="rtl">وَاِنْ طَعِمْتُ مَدَ الْأَيَّامِ يُزْرِيْنِي</td></tr>',
-      rumusIdn: "Jawab",
-      ayat: '<tr><td dir="rtl">وَاَمَّا الَّذِيْنَ كَفَرُوْا فَيَقُوْلُوْنَ مَاذَآ اَرَادَ اللّٰهُ بِهٰذَا مَثَلًاۘ</td></tr>',
-      ayatIdn: "Dan adapun orang-orang kafir, mereka berkata, \"Apa maksud Allah dengan perumpamaan ini?\" (QS. Al-Baqarah: 26)"
-    },
-    "Lanjutan": {
-      rumus: '<tr><td dir="rtl">وَيَبْعُدُ هَمَّ عَنْ قَلْبِيْ وَبَعْضُهُ</td></tr><tr><td dir="rtl">وَبِعَثْ الرُّوْحِ وَالْجَبَرَاتِ تَأْتِيْنِي</td></tr>',
-      rumusIdn: "Lanjutan (Jawabul Jawab)",
-      ayat: '<tr><td dir="rtl">يُضِلُّ بِهٖ كَثِيْرًا وَّيَهْدِيْ بِهٖ كَثِيْرًاۗ وَمَا يُضِلُّ بِهٖٓ اِلَّا الْفٰسِقِيْنَ</td></tr>',
-      ayatIdn: "Dengan (perumpamaan) itu banyak orang yang dibiarkan-Nya sesat, dan dengan itu (pula) banyak orang yang diberi-Nya petunjuk. Tetapi tidak ada yang Dia sesatkan dengan itu selain orang-orang fasik. (QS. Al-Baqarah: 26)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">مَدْحُ النَّبِيِّ بَهِيِّ الْوَجْهِ يُشْجِيْنِي</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">وَاِنْ طَعِمْتُ مَدَ الْأَيَّامِ يُزْرِيْنِي</div></div></div>`,
+      rumusIdn: "Rumus Jawab Jiharkah",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَاَمَّا الَّذِيْنَ كَفَرُوْا فَيَقُوْلُوْنَ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">مَاذَآ اَرَادَ اللّٰهُ بِهٰذَا مَثَلًاۘ</div></div></div>`,
+      ayatIdn: "Dan adapun orang-orang kafir, mereka berkata, \"Apa maksud Allah dengan perumpamaan ini?\""
     }
   },
-
-  /* =============================== SIKA =============================== */
   "Sika": {
     "Dasar": {
-      rumus: '<tr><td dir="rtl">مَوْلَايَ كَتَبْتَ رَحْمَةَ النَّاسِ</td></tr><tr><td dir="rtl">فَضْلًا وَكَرَمَ</td></tr>',
-      rumusIdn: "Dasar (Awal Maqom)",
-      ayat: '<tr><td dir="rtl">الَّذِيْنَ يَنْقُضُوْنَ عَهْدَ اللّٰهِ مِنْ بَعْدِ مِيْثَاقِهٖ</td></tr>',
-      ayatIdn: "(Yaitu) orang-orang yang melanggar perjanjian Allah setelah (perjanjian) itu diteguhkan. (QS. Al-Baqarah: 27)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">مَوْلَايَ كَتَبْتَ رَحْمَةَ النَّاسِ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">فَضْلًا وَكَرَمَ</div></div></div>`,
+      rumusIdn: "Rumus Dasar Sika",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">الَّذِيْنَ يَنْقُضُوْنَ عَهْدَ اللّٰهِ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">مِنْ بَعْدِ مِيْثَاقِهٖ</div></div></div>`,
+      ayatIdn: "(Yaitu) orang-orang yang melanggar perjanjian Allah setelah (perjanjian) itu diteguhkan."
     },
     "Iroqi": {
-      rumus: '<tr><td dir="rtl">فَالْمَرْجِعُ وَالْمَآلُ وَالْكُلُّ</td></tr><tr><td dir="rtl">إِلَيْكَ غُرْبٌ وَعَجَمٌ</td></tr>',
-      rumusIdn: "Iroqi",
-      ayat: '<tr><td dir="rtl">وَيَقْطَعُوْنَ مَآ اَمَرَ اللّٰهُ بِهٖٓ اَنْ يُّوْصَلَ وَيُفْسِدُوْنَ فِى الْاَرْضِۗ</td></tr>',
-      ayatIdn: "Dan memutuskan apa yang diperintahkan Allah untuk disambungkan, serta berbuat kerusakan di bumi. (QS. Al-Baqarah: 27)"
-    },
-    "Turki Jawab": {
-      rumus: '<tr><td dir="rtl">فَارْحَمْ ذُلِّيْ وَوَقِّتِي</td></tr><tr><td dir="rtl">بَيْنَ يَدَيْكَ إِنْ زَلَّ قَدَمَ</td></tr>',
-      rumusIdn: "Turki / Jawab",
-      ayat: '<tr><td dir="rtl">اُولٰۤىِٕكَ هُمُ الْخٰسِرُوْنَ</td></tr>',
-      ayatIdn: "Mereka itulah orang-orang yang rugi. (QS. Al-Baqarah: 27)"
-    },
-    "Romala": {
-      rumus: '<tr><td dir="rtl">فَالْحَمْدُ مِنِّيْ وَاَفْتَلِي</td></tr><tr><td dir="rtl">بَيْنَ يَدَيْكَ إِنْ زَلَّ قَدَمَ</td></tr>',
-      rumusIdn: "Romala (Jawabul Jawab)",
-      ayat: '<tr><td dir="rtl">كَيْفَ تَكْفُرُوْنَ بِاللّٰهِ وَكُنْتُمْ اَمْوَاتًا فَاَحْيَاكُمْۚ</td></tr>',
-      ayatIdn: "Bagaimana kamu ingkar kepada Allah, padahal kamu tadinya mati, lalu Dia menghidupkan kamu. (QS. Al-Baqarah: 28)"
+      rumus: `<div class="bait-row"><div class="col-right"><div class="arabic-text">فَالْمَرْجِعُ وَالْمَآلُ وَالْكُلُّ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">إِلَيْكَ غُرْبٌ وَعَجَمٌ</div></div></div>`,
+      rumusIdn: "Rumus Iroqi Sika",
+      ayat: `<div class="bait-row"><div class="col-right"><div class="arabic-text">وَيَقْطَعُوْنَ مَآ اَمَرَ اللّٰهُ بِهٖٓ</div></div><div class="col-center">☪</div><div class="col-left"><div class="arabic-text">اَنْ يُّوْصَلَ وَيُفْسِدُوْنَ فِى الْاَرْضِۗ</div></div></div>`,
+      ayatIdn: "Dan memutuskan apa yang diperintahkan Allah untuk disambungkan, serta berbuat kerusakan di bumi."
     }
   }
-
 };
