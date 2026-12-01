@@ -121,7 +121,7 @@ window.DaftarAyat = {
   /* =============================== 5. ROST =============================== */
   "Rost": {
     "Asli": {
-      rumus: '<tr><td dir="rtl">يَا سَيِّدَ</td></tr><tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عَلَمَ الْهَدٰى</td></tr><tr><td dir="rtl">يَا بَدْرَتِمٍّ فِي الْوُجُودِ عَلَى الْمَدٰى</td></tr>',
+      rumus: '<tr><td dir="rtl'>يَا سَيِّدًا</td></tr><tr><td dir="rtl">يَا سَيِّدًا الْكَوْنَيْنِ يَا عَلَمَ الْهَدٰى</td></tr><tr><td dir="rtl">يَا بَدْرَتِمٍّ فِي الْوُجُودِ عَلَى الْمَدٰى</td></tr>',
       rumusIdn: "Rost - Awal Maqom",
       ayat: '<tr><td dir="rtl">بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ ۚ ﴿٢٠﴾</td></tr>',
       ayatIdn: "Di antara keduanya ada batas yang tidak dilampaui oleh masing-masing."
