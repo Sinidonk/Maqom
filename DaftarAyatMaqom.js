@@ -1,6 +1,3 @@
-/* =====================================================================
-   DaftarAyat.js (7 Maqam - Referensi Tausyih Akademik + Ar-Rahman)
-   ===================================================================== */
 window.DaftarAyat = {
 
   /* =============================== 1. BAYYATI =============================== */
@@ -124,19 +121,19 @@ window.DaftarAyat = {
   /* =============================== 5. ROST =============================== */
   "Rost": {
     "Asli": {
-      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr>',
+      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr><tr><td dir="rtl">يَا كَوْكَبًا فَوْقَ الْبُدُوْرِ بِحُسْنِهِ</td></tr><tr><td dir="rtl">يَا مُرْسَلًا بِالْحَقِّ دَائِمًا سَرْمَدًا</td></tr>',
       rumusIdn: "Rost - Awal Maqom",
       ayat: '<tr><td dir="rtl">بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ ۚ ﴿٢٠﴾</td></tr>',
       ayatIdn: "Di antara keduanya ada batas yang tidak dilampaui oleh masing-masing."
     },
     "Alannawa": {
-      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr>',
+      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr><tr><td dir="rtl">يَا كَوْكَبًا فَوْقَ الْبُدُوْرِ بِحُسْنِهِ</td></tr><tr><td dir="rtl">يَا مُرْسَلًا بِالْحَقِّ دَائِمًا سَرْمَدًا</td></tr>',
       rumusIdn: "Rost - Nawa",
       ayat: '<tr><td dir="rtl">فَبِاَيِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ ﴿٢١﴾</td></tr>',
       ayatIdn: "Maka nikmat Tuhanmu yang manakah yang kamu dustakan?"
     },
     "Bait 3": {
-      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr>',
+      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr><tr><td dir="rtl">يَا كَوْكَبًا فَوْقَ الْبُدُوْرِ بِحُسْنِهِ</td></tr><tr><td dir="rtl">يَا مُرْسَلًا بِالْحَقِّ دَائِمًا سَرْمَدًا</td></tr>',
       rumusIdn: "Rost - Jawab",
       ayat: '<tr><td dir="rtl">يَخْرُجُ مِنْهُمَا اللُّؤْلُؤُ وَالْمَرْجَانُ ۚ ﴿٢٢﴾</td></tr>',
       ayatIdn: "Dari keduanya keluar mutiara dan marjan."
