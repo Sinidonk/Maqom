@@ -68,21 +68,21 @@ window.DaftarAyat = {
 
   /* =============================== 3. NIHAWAND =============================== */
   "Nihawand": {
-    "Bait 1": {
+    "Asli": {
       rumus: '<tr><td dir="rtl">إِلَى كَمْ ذَالَّتِجَالِي وَذَالَّتِجَالِي</td></tr><tr><td dir="rtl">إِمَّا يَكْفِيكَ يَا عُصْنِ النَّسَائِي</td></tr>',
-      rumusIdn: "Nihawand - Bait 1",
+      rumusIdn: "Nihawand - Asli",
       ayat: '<tr><td dir="rtl">إِلَى كَمْ ذَالَّتِجَالِي وَذَالَّتِجَالِي</td></tr><tr><td dir="rtl">إِمَّا يَكْفِيكَ يَا عُصْنِ النَّسَائِي</td></tr>',
       ayatIdn: "Sampai kapan kehinaanku dan kehinaanku ini; cukuplah bagimu wahai dahan kaum wanita."
     },
-    "Bait 2": {
+    "Jawab": {
       rumus: '<tr><td dir="rtl">وَجَسَامِي مَعَ قَنَاتِي لِفِعَالِي شَاهِدَانِ</td></tr><tr><td dir="rtl">وَإِذَا مَالَازَضُ صَارَتْ وَرِدَةً مِثْلَ الدِّهَانِ</td></tr>',
-      rumusIdn: "Nihawand - Bait 2",
+      rumusIdn: "Nihawand - Jawab",
       ayat: '<tr><td dir="rtl">وَجَسَامِي مَعَ قَنَاتِي لِفِعَالِي شَاهِدَانِ</td></tr><tr><td dir="rtl">وَإِذَا مَالَازَضُ صَارَتْ وَرِدَةً مِثْلَ الدِّهَانِ</td></tr>',
       ayatIdn: "Tubuhku bersama tombakku menjadi dua saksi atas perbuatanku; dan apabila ia condong, jadilah ia bunga seperti minyak."
     },
-    "Bait 3": {
+    "Jawabul Jawab": {
       rumus: '<tr><td dir="rtl">وَالْدِمَّا تَجْرِي عَلَيْهَا لَوْنُهَا أَحْمَرُ قَانِي</td></tr><tr><td dir="rtl">-</td></tr>',
-      rumusIdn: "Nihawand - Bait 3",
+      rumusIdn: "Nihawand - Jawabul Jawab",
       ayat: '<tr><td dir="rtl">وَالْدِمَّا تَجْرِي عَلَيْهَا لَوْنُهَا أَحْمَرُ قَانِي</td></tr>',
       ayatIdn: "Dan darah mengalir di atasnya, warnanya merah tua yang pekat."
     }
