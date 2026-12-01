@@ -124,19 +124,19 @@ window.DaftarAyat = {
   /* =============================== 5. ROST =============================== */
   "Rost": {
     "Asli": {
-      rumus: '<tr><td dir="rtl">أَشْرَقَ النُّوْرُ فِي الْعَوَالِمِ لَمَّا</td></tr><tr><td dir="rtl">بَشَّرَتْهَا بِأَحْمَدَ الْأَنْبِيَاءِ</td></tr>',
+      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr>',
       rumusIdn: "Rost - Awal Maqom",
       ayat: '<tr><td dir="rtl">بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ ۚ ﴿٢٠﴾</td></tr>',
       ayatIdn: "Di antara keduanya ada batas yang tidak dilampaui oleh masing-masing."
     },
     "Alannawa": {
-      rumus: '<tr><td dir="rtl">بِالْيَتِيْمِ الْأُمِّيِّ وَالْبَشَرِ الْمُوحَى</td></tr><tr><td dir="rtl">إِلَيْهِ الْعُلُومَ وَالْأَنْبِيَاءِ</td></tr>',
+      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr>',
       rumusIdn: "Rost - Nawa",
       ayat: '<tr><td dir="rtl">فَبِاَيِّ اٰلَآءِ رَبِّكُمَا تُكَذِّبٰنِ ﴿٢١﴾</td></tr>',
       ayatIdn: "Maka nikmat Tuhanmu yang manakah yang kamu dustakan?"
     },
     "Bait 3": {
-      rumus: '<tr><td dir="rtl">قُوَّةُ اللهِ إِنْ تَوَلَّتْ ضَعِيْفًا</td></tr><tr><td dir="rtl">تَعِبَتْ فِي مَرَاسِيْهِ الْأَقْوِيَاءُ</td></tr>',
+      rumus: '<tr><td dir="rtl">يَا سَيِّدَ الْكَوْنَيْنِ يَا عُلَمَ الْهَدَى</td></tr><tr><td dir="rtl">يَا بَذْرِيَّ فِي الْوُجُودِ عَلَى الْمَدَى</td></tr>',
       rumusIdn: "Rost - Jawab",
       ayat: '<tr><td dir="rtl">يَخْرُجُ مِنْهُمَا اللُّؤْلُؤُ وَالْمَرْجَانُ ۚ ﴿٢٢﴾</td></tr>',
       ayatIdn: "Dari keduanya keluar mutiara dan marjan."
