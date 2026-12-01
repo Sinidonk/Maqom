@@ -1,6 +1,5 @@
 /* =====================================================================
-   Daftar-Ayat.js
-   Sumber konten: DaftarAyatMTQnya.html (7 Maqam - H. Muammar ZA)
+   DaftarAyat.js (7 Maqam - H. Muammar ZA)
    ===================================================================== */
 window.DaftarAyat = {
 
